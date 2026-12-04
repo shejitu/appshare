@@ -1,8 +1,0 @@
-{
-  "version": "A.10.15",
-  "code": 101015,
-  "page": "https://github.com/shejitu/appshare/releases/tag/musi-beta-vA.10.15",
-  "apk": "https://github.com/shejitu/appshare/releases/download/musi-beta-vA.10.15/musi-beta-vA.10.15.apk",
-  "size": 3000822,
-  "notes": "1.10.15 更新\n- 新增历史搜索记录：搜过的片名会记住，下次点进搜索框、还没打字时直接列出历史，点一下就能搜，不用重输；最多留 10 条，底下可一键清除。\n- 修下载后不弹安装的问题：老电视上下载完安装器弹不出来，本版加了兜底——先用系统安装服务直接装；再不行会弹一个带文件路径的提示，告诉你用电视自带的文件管理器打开安装包安装。\n- 默认播放源仍为红牛（设置里可换）。"
-}
