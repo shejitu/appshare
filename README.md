@@ -15,7 +15,6 @@
 | App | 标识 | 渠道 | 最新版本 | 大小 | 下载 |
 | --- | --- | --- | --- | --- | --- |
 | **慕思浏览器** | `musi` | 对外 | v1.10.15 (11015) | 2.86 MiB | [下载](https://github.com/shejitu/appshare/releases/download/musi-v1.10.15/musi-v1.10.15.apk) |
-| **慕思浏览器内测版** | `musi-beta` | 内测 | vA.10.15 (101015) | 2.86 MiB | [下载](https://github.com/shejitu/appshare/releases/download/musi-beta-vA.10.15/musi-beta-vA.10.15.apk) |
 | **滚动提示器** | `scrollprompter` | 对外 | v1.8 (9) | 5.80 MiB | [下载](https://github.com/shejitu/appshare/releases/download/scrollprompter-v1.8/scrollprompter-v1.8.apk) |
 | **予知影视** | `yuzhi` | 对外 | v1.0.0 (10000) | 30.68 MiB | [下载](https://github.com/shejitu/appshare/releases/download/yuzhi-v1.0.0/yuzhi-v1.0.0.apk) |
 <!-- APPS:END -->
@@ -27,7 +26,6 @@
 慕思浏览器**对外版**（`musi`）是限期体验版：**有效期至 2026-12-31（北京时间）**。
 到期后不能点播，会提示「体验版本到期，需要新版本请联系微信：shejitu」，点确定后自动退出。
 
-内测通道（`musi-beta`）供本人验收使用，**不受时间限制**；客户不需要、也不应该拿这条线的包。
 
 > 判断是否到期不只看手机本地时间：App 会取一次网络时间做基准，并用开机计时推进，
 > 把系统日期往前调绕不过去。到期判定按北京时间算，改时区同样无效。
@@ -43,8 +41,6 @@
   「播放失败自动换源」。豆瓣榜单、连续剧场、搜索、分类这些发现与点播入口不受影响。
   想核对现在到底在用哪些源：**设置页 →「影视源清单」**（站名 + 域名 + 条数 + 更新时间）。
 
-**内测通道（`musi-beta`）内容全量**：直播保留源里的所有频道（含卫视、港澳台、国际新闻），
-顶栏「仓库」照旧可用，**也**没有时间限制。
 两条线用同一份源码，靠版本号首字符区分（`1.` 对外 / `A.` 内测），不是两套代码。
 
 > 为什么分开：内测是用来验功能的，内容被砍掉就验不出「源坏了」还是「限制生效」；
