@@ -12,7 +12,7 @@
       "needs": [
         "camera"
       ],
-      "enabled": false,
+      "enabled": true,
       "url": "exp-mediapipe-gesture-1.0.0.zip",
       "size": 10858393,
       "sha256": "7d0349e5d981fbb74867918e666a6062e687b54c03ba6d8f280533b31b93a8f9"
@@ -26,7 +26,7 @@
       "versionCode": 1,
       "license": "Apache-2.0",
       "needs": [],
-      "enabled": false,
+      "enabled": true,
       "url": "exp-transformers-lab-1.0.0.zip",
       "size": 9413107,
       "sha256": "709122bcc965aeba38f99faf40d90b6bcfd1663012fb519efd0f812baf0eda4c"
@@ -40,7 +40,7 @@
       "versionCode": 1,
       "license": "Apache-2.0",
       "needs": [],
-      "enabled": false,
+      "enabled": true,
       "url": "exp-tesseract-ocr-1.0.0.zip",
       "size": 7635272,
       "sha256": "9b7787dad52e4aff83c1182a39acd10e33adaeea86f9c6c8f05ef45168618a61"
@@ -54,7 +54,7 @@
       "versionCode": 1,
       "license": "Apache-2.0",
       "needs": [],
-      "enabled": false,
+      "enabled": true,
       "url": "exp-squoosh-img-1.0.0.zip",
       "size": 365209,
       "sha256": "79465f998544c8334ed42be45a672e76c7886f2fea885d1c112c18d3cf4b6830"
@@ -68,7 +68,7 @@
       "versionCode": 1,
       "license": "Apache-2.0",
       "needs": [],
-      "enabled": false,
+      "enabled": true,
       "url": "exp-gnm-head-lab-1.0.0.zip",
       "size": 3665585,
       "sha256": "250372cf964218204a6b26ef9053348c6676c1743c544bd6271425cba7fed528"
@@ -82,7 +82,7 @@
       "versionCode": 14,
       "license": "自有",
       "needs": [],
-      "enabled": false,
+      "enabled": true,
       "url": "exp-splat-lab-1.2.0.zip",
       "size": 8252,
       "sha256": "1a0e42070295222bb421c9562d95851e183b4adf9570a63d9558e5cb7df6811e"
@@ -96,7 +96,7 @@
       "versionCode": 3,
       "license": "MIT",
       "needs": [],
-      "enabled": false,
+      "enabled": true,
       "url": "exp-mind-map-1.0.2.zip",
       "size": 92417,
       "sha256": "5c08e47ff4d8985bbd344cd0cc176ccdf593acf8f2f7d86aa3f64ce03e47ccc3"
@@ -110,7 +110,7 @@
       "versionCode": 1,
       "license": "Apache-2.0",
       "needs": [],
-      "enabled": false,
+      "enabled": true,
       "url": "exp-id-photo-1.0.0.zip",
       "size": 9019399,
       "sha256": "11b508085bf12ba05f696a79a185459228c6a42f29839d82aca0d667331b2bde"
