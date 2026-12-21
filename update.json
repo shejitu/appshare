@@ -1,12 +1,13 @@
 {
   "versionCode": 22,
   "versionName": "1.0.21",
-  "url": "https://musi-mirror.edgeone.dev/musibrowser-lite-1.0.21.apk",
+  "url": "https://www.modelscope.cn/api/v1/datasets/yxxwdf/musibrowser-dist/repo?Revision=master&FilePath=musibrowser-lite-1.0.21.apk",
   "urls": [
-    "https://musi-mirror.edgeone.dev/musibrowser-lite-1.0.21.apk",
-    "https://raw.githubusercontent.com/shejitu/appshare/main/musibrowser-lite-1.0.21.apk"
+    "https://www.modelscope.cn/api/v1/datasets/yxxwdf/musibrowser-dist/repo?Revision=master&FilePath=musibrowser-lite-1.0.21.apk",
+    "https://raw.githubusercontent.com/shejitu/appshare/main/musibrowser-lite-1.0.21.apk",
+    "https://musi-mirror.edgeone.dev/musibrowser-lite-1.0.21.apk"
   ],
   "sha256": "c4856d968f333ef90166fcc9e382a2b2b04bec32e9cfe3c512d26d4c40772011",
   "size": 9027455,
-  "notes": "慕思浏览器 1.0.21\n· 作者小屋新增「实验体验」9项：手势/小模型/OCR/图片压缩/GNM头部/高斯泼溅/思维导图/证件照/音乐编码，下载到本地在浏览器内体验\n· 更新与下载线路：EdgeOne镜像+GitHub主源\n· 老用户本次请手动覆盖安装"
+  "notes": "慕思浏览器 1.0.21\n· 作者小屋新增「实验体验」9项：手势/小模型/OCR/图片压缩/GNM头部/高斯泼溅/思维导图/证件照/音乐编码，下载到本地在浏览器内体验\n· 更新与下载线路：魔搭主源+GitHub兜底+EdgeOne海外备用\n· 老用户本次请手动覆盖安装"
 }
