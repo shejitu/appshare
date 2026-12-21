@@ -1,0 +1,13 @@
+{
+  "version": "20261221",
+  "versionCode": 1,
+  "title": "笑握刀锋文集",
+  "count": 429,
+  "url": "xiaowodao-wenji.epub",
+  "urls": [
+    "https://musi-mirror.edgeone.dev/xiaowodao-wenji.epub",
+    "https://raw.githubusercontent.com/shejitu/appshare/main/xiaowodao-wenji.epub"
+  ],
+  "sha256": "f646e452deaf0427631bcb9172e1c522de256ae44223cd7e1a67c7b8ac4eab18",
+  "size": 2738421
+}

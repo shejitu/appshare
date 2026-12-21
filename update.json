@@ -1,0 +1,12 @@
+{
+  "versionCode": 21,
+  "versionName": "1.0.20",
+  "url": "https://musi-mirror.edgeone.dev/musibrowser-lite-1.0.20.apk",
+  "urls": [
+    "https://musi-mirror.edgeone.dev/musibrowser-lite-1.0.20.apk",
+    "https://raw.githubusercontent.com/shejitu/appshare/main/musibrowser-lite-1.0.20.apk"
+  ],
+  "sha256": "b66a333356d6f82d67b237b684b55327cd26b47203cc50d12f553bd51ed05f6d",
+  "size": 9003358,
+  "notes": "慕思浏览器 1.0.20\n· 萌宠小慕与 3D 建模正式发布\n· 书架新增《笑握刀锋文集》\n· 更新与下载线路迁移至 EdgeOne 镜像 + GitHub"
+}

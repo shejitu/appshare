@@ -1,0 +1,133 @@
+{
+  "version": 1,
+  "items": [
+    {
+      "id": "mediapipe-gesture",
+      "name": "MediaPipe 手势实验室",
+      "desc": "摄像头实时识别手势与手部关键点，端侧推理不上传。",
+      "type": "pack",
+      "version": "1.0.0",
+      "versionCode": 1,
+      "license": "Apache-2.0",
+      "needs": [
+        "camera"
+      ],
+      "enabled": false,
+      "url": "exp-mediapipe-gesture-1.0.0.zip",
+      "size": 10858393,
+      "sha256": "7d0349e5d981fbb74867918e666a6062e687b54c03ba6d8f280533b31b93a8f9"
+    },
+    {
+      "id": "transformers-lab",
+      "name": "Transformers.js 小模型实验室",
+      "desc": "浏览器内本地跑小模型（图像分类），WASM 推理不上传。",
+      "type": "pack",
+      "version": "1.0.0",
+      "versionCode": 1,
+      "license": "Apache-2.0",
+      "needs": [],
+      "enabled": false,
+      "url": "exp-transformers-lab-1.0.0.zip",
+      "size": 9413107,
+      "sha256": "709122bcc965aeba38f99faf40d90b6bcfd1663012fb519efd0f812baf0eda4c"
+    },
+    {
+      "id": "tesseract-ocr",
+      "name": "本地 OCR 取字",
+      "desc": "拍照/选图识别中英文文字，本地运行不上传。",
+      "type": "pack",
+      "version": "1.0.0",
+      "versionCode": 1,
+      "license": "Apache-2.0",
+      "needs": [],
+      "enabled": false,
+      "url": "exp-tesseract-ocr-1.0.0.zip",
+      "size": 7635272,
+      "sha256": "9b7787dad52e4aff83c1182a39acd10e33adaeea86f9c6c8f05ef45168618a61"
+    },
+    {
+      "id": "squoosh-img",
+      "name": "Squoosh 图片压缩",
+      "desc": "本地压缩/转格式，对比画质与体积。",
+      "type": "pack",
+      "version": "1.0.0",
+      "versionCode": 1,
+      "license": "Apache-2.0",
+      "needs": [],
+      "enabled": false,
+      "url": "exp-squoosh-img-1.0.0.zip",
+      "size": 365209,
+      "sha256": "79465f998544c8334ed42be45a672e76c7886f2fea885d1c112c18d3cf4b6830"
+    },
+    {
+      "id": "gnm-head-lab",
+      "name": "GNM 头部实验室",
+      "desc": "Google GNM 参数化 3D 人头轻量版：滑杆捏脸换表情，本地离线。",
+      "type": "pack",
+      "version": "1.0.0",
+      "versionCode": 1,
+      "license": "Apache-2.0",
+      "needs": [],
+      "enabled": false,
+      "url": "exp-gnm-head-lab-1.0.0.zip",
+      "size": 3665585,
+      "sha256": "250372cf964218204a6b26ef9053348c6676c1743c544bd6271425cba7fed528"
+    },
+    {
+      "id": "splat-lab",
+      "name": "3D 高斯泼溅实验室",
+      "desc": "本地环视 3D 高斯泼溅场景：内置自生成示例，可打开自己的 .spz/.ply/.splat 文件，只做查看器。",
+      "type": "pack",
+      "version": "1.2.0",
+      "versionCode": 14,
+      "license": "自有",
+      "needs": [],
+      "enabled": false,
+      "url": "exp-splat-lab-1.2.0.zip",
+      "size": 8252,
+      "sha256": "1a0e42070295222bb421c9562d95851e183b4adf9570a63d9558e5cb7df6811e"
+    },
+    {
+      "id": "mind-map",
+      "name": "思维导图",
+      "desc": "离线中文思维导图：触摸建/改节点、布局切换，导出 PNG/JSON、导入 JSON，自动保存在本机。",
+      "type": "pack",
+      "version": "1.0.2",
+      "versionCode": 3,
+      "license": "MIT",
+      "needs": [],
+      "enabled": false,
+      "url": "exp-mind-map-1.0.2.zip",
+      "size": 92417,
+      "sha256": "5c08e47ff4d8985bbd344cd0cc176ccdf593acf8f2f7d86aa3f64ce03e47ccc3"
+    },
+    {
+      "id": "id-photo",
+      "name": "证件照制作",
+      "desc": "选照片本地 AI 抠图换白/蓝/红底，裁一寸/二寸保存 PNG，不上传。",
+      "type": "pack",
+      "version": "1.0.0",
+      "versionCode": 1,
+      "license": "Apache-2.0",
+      "needs": [],
+      "enabled": false,
+      "url": "exp-id-photo-1.0.0.zip",
+      "size": 9019399,
+      "sha256": "11b508085bf12ba05f696a79a185459228c6a42f29839d82aca0d667331b2bde"
+    },
+    {
+      "id": "strudel",
+      "name": "Strudel 现场编码音乐",
+      "desc": "几行代码实时生成音乐（外链官方站，AGPL-3.0 不打包）。",
+      "type": "link",
+      "version": "1.0.0",
+      "versionCode": 1,
+      "license": "AGPL-3.0",
+      "needs": [],
+      "enabled": true,
+      "url": "https://strudel.cc/",
+      "size": 0,
+      "sha256": ""
+    }
+  ]
+}
