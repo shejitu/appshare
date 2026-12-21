@@ -1,12 +1,12 @@
 {
-  "versionCode": 21,
-  "versionName": "1.0.20",
-  "url": "https://musi-mirror.edgeone.dev/musibrowser-lite-1.0.20.apk",
+  "versionCode": 22,
+  "versionName": "1.0.21",
+  "url": "https://musi-mirror.edgeone.dev/musibrowser-lite-1.0.21.apk",
   "urls": [
-    "https://musi-mirror.edgeone.dev/musibrowser-lite-1.0.20.apk",
-    "https://raw.githubusercontent.com/shejitu/appshare/main/musibrowser-lite-1.0.20.apk"
+    "https://musi-mirror.edgeone.dev/musibrowser-lite-1.0.21.apk",
+    "https://raw.githubusercontent.com/shejitu/appshare/main/musibrowser-lite-1.0.21.apk"
   ],
-  "sha256": "b66a333356d6f82d67b237b684b55327cd26b47203cc50d12f553bd51ed05f6d",
-  "size": 9003358,
-  "notes": "慕思浏览器 1.0.20\n· 萌宠小慕与 3D 建模正式发布\n· 书架新增《笑握刀锋文集》\n· 更新与下载线路迁移至 EdgeOne 镜像 + GitHub"
+  "sha256": "c4856d968f333ef90166fcc9e382a2b2b04bec32e9cfe3c512d26d4c40772011",
+  "size": 9027455,
+  "notes": "慕思浏览器 1.0.21\n· 作者小屋新增「实验体验」9项：手势/小模型/OCR/图片压缩/GNM头部/高斯泼溅/思维导图/证件照/音乐编码，下载到本地在浏览器内体验\n· 更新与下载线路：EdgeOne镜像+GitHub主源\n· 老用户本次请手动覆盖安装"
 }
