@@ -1,13 +1,14 @@
 {
-  "versionCode": 22,
-  "versionName": "1.0.21",
-  "url": "https://raw.githubusercontent.com/shejitu/appshare/main/musibrowser-lite-1.0.21.apk",
+  "versionCode": 23,
+  "versionName": "1.0.22",
+  "url": "https://gitee.com/xwdfyx/appshare/releases/download/v1.0.22/musibrowser-lite-1.0.22.apk",
   "urls": [
-    "https://raw.githubusercontent.com/shejitu/appshare/main/musibrowser-lite-1.0.21.apk",
-    "https://cdn.jsdelivr.net/gh/shejitu/appshare@main/musibrowser-lite-1.0.21.apk",
-    "https://musi-mirror.edgeone.dev/musibrowser-lite-1.0.21.apk"
+    "https://gitee.com/xwdfyx/appshare/releases/download/v1.0.22/musibrowser-lite-1.0.22.apk",
+    "https://cdn.jsdelivr.net/gh/shejitu/appshare@main/musibrowser-lite-1.0.22.apk",
+    "https://raw.githubusercontent.com/shejitu/appshare/main/musibrowser-lite-1.0.22.apk",
+    "https://musi-mirror.edgeone.dev/musibrowser-lite-1.0.22.apk"
   ],
-  "sha256": "c4856d968f333ef90166fcc9e382a2b2b04bec32e9cfe3c512d26d4c40772011",
-  "size": 9027455,
-  "notes": "慕思浏览器 1.0.21\n· 作者小屋新增「实验体验」9项：手势/小模型/OCR/图片压缩/GNM头部/高斯泼溅/思维导图/证件照/音乐编码，下载到本地在浏览器内体验\n· 更新与下载线路：GitHub主源+jsDelivr镜像+EdgeOne备用\n· 老用户本次请手动覆盖安装"
+  "sha256": "822f7ca11be64eecd6e0b648430f5e69b58aec0c8596376ec9f99f64327a46aa",
+  "size": 9390484,
+  "notes": "慕思浏览器 1.0.22 圣诞版\n• 圣诞公告：主页公告换上圣诞氛围图，小猫风格与功能信息保留\n• 前沿科技：实验体验 9 项移入「前沿科技」（手势实验室、小模型实验室、本地 OCR、图片压缩、现场编码音乐、GNM 头部、3D 高斯泼溅、思维导图、证件照）\n• 多源更新：检查更新多源轮询（Gitee→jsDelivr→GitHub→EdgeOne），任一源失效其他仍可用"
 }
