@@ -142,6 +142,20 @@
       "url": "https://lab.edizegemercan.com/posts/nobody/",
       "size": 0,
       "sha256": ""
+    },
+    {
+      "id": "citywalk-shinjuku",
+      "name": "City Walk 新宿巨人模拟器",
+      "desc": "3D 新宿城市漫步与巨人踩踏模拟（外链；摇杆/WASD 移动、点按/空格踩踏，需较强设备）。",
+      "type": "link",
+      "version": "0.3.0",
+      "versionCode": 1,
+      "license": "未知（外链）",
+      "needs": [],
+      "enabled": true,
+      "url": "https://citywalk-shinjuku.pipedmyrrh32.chatgpt.site",
+      "size": 0,
+      "sha256": ""
     }
   ]
 }
