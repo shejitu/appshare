@@ -1,14 +1,14 @@
 {
-  "versionCode": 25,
-  "versionName": "1.0.24",
-  "url": "https://gitee.com/xwdfyx/appshare/releases/download/v1.0.24/musibrowser-lite-1.0.24.apk",
+  "versionCode": 26,
+  "versionName": "1.0.25",
+  "url": "https://gitee.com/xwdfyx/appshare/releases/download/v1.0.25/musibrowser-lite-1.0.25.apk",
   "urls": [
-    "https://gitee.com/xwdfyx/appshare/releases/download/v1.0.24/musibrowser-lite-1.0.24.apk",
-    "https://cdn.jsdelivr.net/gh/shejitu/appshare@main/musibrowser-lite-1.0.24.apk",
-    "https://raw.githubusercontent.com/shejitu/appshare/main/musibrowser-lite-1.0.24.apk",
-    "https://musi-mirror.edgeone.dev/musibrowser-lite-1.0.24.apk"
+    "https://gitee.com/xwdfyx/appshare/releases/download/v1.0.25/musibrowser-lite-1.0.25.apk",
+    "https://cdn.jsdelivr.net/gh/shejitu/appshare@main/musibrowser-lite-1.0.25.apk",
+    "https://raw.githubusercontent.com/shejitu/appshare/main/musibrowser-lite-1.0.25.apk",
+    "https://musi-mirror.edgeone.dev/musibrowser-lite-1.0.25.apk"
   ],
-  "sha256": "155c58ed0be2b7b304ac0fa06a13cca1616dc9eaf4ed7812ae4bd6e47d4e241d",
-  "size": 12929512,
-  "notes": "慕思浏览器 1.0.24：五项真机修复（象棋大师档、红白机玛丽、作者小屋幕墙计算、搜索浮窗回位、萌宠移位）、移除轻站继续观看、去掉 hnyun 线路、网盘聚合（百度/夸克/天翼原生浏览）、棋类走法全面修复，多源更新。"
+  "sha256": "53817b85f735a2d4e8bc3f6867701488411a410dc9f5f9dbf86f40b4c29dd6db",
+  "size": 12982760,
+  "notes": "慕思浏览器 1.0.25：网盘聚合入口修复、全球电台（息屏开关默认关）、手机遥控电视，多源更新。"
 }
