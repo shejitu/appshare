@@ -1,14 +1,14 @@
 {
-  "versionCode": 27,
-  "versionName": "1.0.26",
-  "url": "https://gitee.com/xwdfyx/appshare/releases/download/v1.0.26/musibrowser-lite-1.0.26.apk",
+  "versionCode": 28,
+  "versionName": "1.0.27",
+  "url": "https://cdn.jsdelivr.net/gh/shejitu/appshare@main/musibrowser-lite-1.0.27.apk",
   "urls": [
-    "https://gitee.com/xwdfyx/appshare/releases/download/v1.0.26/musibrowser-lite-1.0.26.apk",
-    "https://cdn.jsdelivr.net/gh/shejitu/appshare@main/musibrowser-lite-1.0.26.apk",
-    "https://raw.githubusercontent.com/shejitu/appshare/main/musibrowser-lite-1.0.26.apk",
-    "https://musi-mirror.edgeone.dev/musibrowser-lite-1.0.26.apk"
+    "https://cdn.jsdelivr.net/gh/shejitu/appshare@main/musibrowser-lite-1.0.27.apk",
+    "https://raw.githubusercontent.com/shejitu/appshare/main/musibrowser-lite-1.0.27.apk",
+    "https://musi-mirror.edgeone.dev/musibrowser-lite-1.0.27.apk",
+    "https://gitee.com/xwdfyx/appshare/raw/main/musibrowser-lite-1.0.27.apk"
   ],
-  "sha256": "a6c251667f01327c81b21649f5e803df9800e7f8c8865a22f3643d7889bf67b7",
-  "size": 9542036,
-  "notes": "慕思浏览器 1.0.26：电台入口上主页并中文化（中国台台名/省份/类型中文、热门优先中文台）、网盘聚合移出九宫格且登录交接失败明示卡点、设置移除青少年重复入口、包体瘦身，多源更新。"
+  "sha256": "408bad53f57ee177b4558dc7c6ec81240468e1dcfd31b33dc7faa9d556f79599",
+  "size": 9538628,
+  "notes": "慕思浏览器 1.0.27：接入慕思的世界——游戏新增第四分类「慕思的世界」（排红白机后）、公告栏新增宣传照点击进入，游戏由 CF 托管自动更新、与浏览器版本解耦；青少年模式封堵该入口；加载失败可重试、旧设备明示。多源更新。"
 }
