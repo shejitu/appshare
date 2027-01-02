@@ -1,12 +1,12 @@
 {
   "versionCode": 28,
   "versionName": "1.0.27",
-  "url": "https://cdn.jsdelivr.net/gh/shejitu/appshare@main/musibrowser-lite-1.0.27.apk",
+  "url": "https://gitee.com/xwdfyx/appshare/releases/download/v1.0.27/musibrowser-lite-1.0.27.apk",
   "urls": [
+    "https://gitee.com/xwdfyx/appshare/releases/download/v1.0.27/musibrowser-lite-1.0.27.apk",
     "https://cdn.jsdelivr.net/gh/shejitu/appshare@main/musibrowser-lite-1.0.27.apk",
     "https://raw.githubusercontent.com/shejitu/appshare/main/musibrowser-lite-1.0.27.apk",
-    "https://musi-mirror.edgeone.dev/musibrowser-lite-1.0.27.apk",
-    "https://gitee.com/xwdfyx/appshare/raw/main/musibrowser-lite-1.0.27.apk"
+    "https://musi-mirror.edgeone.dev/musibrowser-lite-1.0.27.apk"
   ],
   "sha256": "408bad53f57ee177b4558dc7c6ec81240468e1dcfd31b33dc7faa9d556f79599",
   "size": 9538628,
